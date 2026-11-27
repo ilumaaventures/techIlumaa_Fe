@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import Cursor from "./Cursor";
 import WebGLBackground from "./WebGLBackground";
 import Hero from "./Hero";
@@ -57,7 +57,7 @@ const projects = [
   {
     id: "socials",
     tag: "SOCIAL PLATFORM",
-    title: "ILUMAA Socials",
+    title: "ILUMAA Studio",
     desc: "A modern social networking platform designed for communities, creators, and businesses.",
     role: "Frontend · Backend · Realtime Systems",
     stack: "React · Node.js · MongoDB · Socket.IO · Cloudinary",
@@ -71,7 +71,7 @@ const projects = [
       "Creator Profile Discovery & Live Push Notification Engine",
       "Trending Content Algorithmic Discovery & Analytics",
     ],
-    body: "ILUMAA Socials enables users to create communities, share posts, upload media, follow creators, exchange real-time messages, receive live notifications, and discover trending content. The platform emphasizes performance, scalability, and a seamless social experience with modern UI and secure authentication.",
+    body: "ILUMAA Studio enables users to create communities, share posts, upload media, follow creators, exchange real-time messages, receive live notifications, and discover trending content. The platform emphasizes performance, scalability, and a seamless social experience with modern UI and secure authentication.",
   },
 ];
 

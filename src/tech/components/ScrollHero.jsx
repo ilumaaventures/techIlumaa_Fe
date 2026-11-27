@@ -2,12 +2,13 @@ import React, { useEffect, useRef } from "react";
 
 const ScrollHero = ({ onProgressUpdate, onPreloadComplete }) => {
   const videoRef = useRef(null);
-  const heroVideoSrc = `${import.meta.env.BASE_URL}tech-hero-energy.mp4`;
+  const heroVideoSrc = `${import.meta.env.BASE_URL}IllumaTech_Updated_1080p.mp4`;
 
   useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.muted = true;
-      videoRef.current.volume = 0;
+    const video = videoRef.current;
+    if (video) {
+      video.muted = true;
+      video.volume = 0;
     }
 
     // Notify preloader that assets are ready
@@ -51,11 +52,12 @@ const ScrollHero = ({ onProgressUpdate, onPreloadComplete }) => {
               <span className="h-1.5 w-1.5 rounded-full bg-sky-400 animate-pulse" />
               Technology &bull; AI &bull; Human Intelligence
             </p>
-            <h1 className="font-heading text-2xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold leading-[1.15] tracking-tight !text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.85)] sm:whitespace-nowrap">
-              Building Scalable Digital Platforms
+            <h1 className="font-heading text-2xl sm:text-4xl md:text-5xl lg:text-[54px] font-extrabold leading-[1.15] tracking-tight !text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.85)]">
+              Offering Technology That Enables Business Growth.
             </h1>
             <p className="hero-subtitle !text-slate-100 text-base sm:text-lg font-medium max-w-2xl drop-shadow-[0_2px_12px_rgba(0,0,0,0.75)]">
-              with Human-Centered Innovation
+              Building Scalable Digital Platforms
+              <br className="hidden sm:inline" /> with Human-Centered Innovation
             </p>
           </div>
         </div>
