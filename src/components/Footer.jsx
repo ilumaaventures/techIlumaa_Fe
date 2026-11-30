@@ -6,24 +6,20 @@ import {
   MapPin,
   Phone,
 } from "lucide-react";
-import { getMainUrl, getTechUrl } from "../utils/domains";
+import { getMainUrl, getTechUrl, getLearningUrl } from "../utils/domains";
 
 function Footer({ isTechnologyPage }) {
   const logoSrc = `${import.meta.env.BASE_URL}ilumaa_logo.png`;
   const techUrl = getTechUrl();
   const mainUrl = getMainUrl();
+  const learningUrl = getLearningUrl();
 
-  const quickLinks = isTechnologyPage
-    ? [
-        { label: "Home", href: mainUrl },
-        { label: "Tech", href: techUrl },
-        { label: "Connect", href: `${mainUrl}#connect` },
-      ]
-    : [
-        { label: "Solutions", href: "/#solutions" },
-        { label: "Tech", href: techUrl },
-        { label: "Connect", href: "/#connect" },
-      ];
+  const quickLinks = [
+    { label: "Tech", href: techUrl },
+    { label: "Learning", href: learningUrl },
+    { label: "Solutions", href: "#projects" },
+    { label: "Connect", href: "#connect" },
+  ];
 
   const chips = [
     "Human Intelligence",
@@ -39,7 +35,7 @@ function Footer({ isTechnologyPage }) {
       <div className="mx-auto max-w-[1520px] px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-[1.2fr_0.75fr_0.85fr_0.7fr]">
           <div>
-            <a href={isTechnologyPage ? mainUrl : "/"} className="inline-block">
+            <a href={techUrl} className="inline-block">
               <img
                 src={logoSrc}
                 alt="ILUMAA"
@@ -83,7 +79,7 @@ function Footer({ isTechnologyPage }) {
             <h3 className="font-heading text-base font-bold text-slate-950">Contact</h3>
             <div className="mt-5 space-y-3.5 text-sm text-slate-600">
               <a
-                href="mailto:connect@ilumaa.com"
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@ilumaa.com" target="_blank" rel="noopener noreferrer"
                 className="flex items-center gap-3 transition hover:text-blue-600"
               >
                 <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-50 text-blue-600">
@@ -113,7 +109,7 @@ function Footer({ isTechnologyPage }) {
             <h3 className="font-heading text-base font-bold text-slate-950">Follow Us</h3>
             <div className="mt-5 flex flex-col gap-3">
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/company/ilumaa/"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-600 transition hover:translate-x-1 hover:text-blue-600"
@@ -124,7 +120,7 @@ function Footer({ isTechnologyPage }) {
                 LinkedIn
               </a>
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/ilumaatech"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-600 transition hover:translate-x-1 hover:text-blue-600"
@@ -135,7 +131,7 @@ function Footer({ isTechnologyPage }) {
                 Instagram
               </a>
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/ilumaatech"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-slate-600 transition hover:translate-x-1 hover:text-blue-600"

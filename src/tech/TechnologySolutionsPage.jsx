@@ -1,4 +1,4 @@
-import React, { useState, useCallback } from "react";
+﻿import React, { useState, useCallback } from "react";
 import "./TechPage.css";
 import Preloader from "./components/Preloader";
 import ScrollHero from "./components/ScrollHero";
@@ -58,21 +58,21 @@ const projects = [
   {
     id: "socials",
     tag: "SOCIAL PLATFORM",
-    title: "ILUMAA Socials",
+    title: "ILUMAA Studio",
     desc: "A modern social networking platform designed for communities, creators, and businesses.",
     role: "Frontend · Backend · Realtime Systems",
     stack: "React · Node.js · MongoDB · Socket.IO · Cloudinary",
     stackPills: ["React", "Node.js", "MongoDB", "Socket.IO", "Cloudinary"],
     result: "Supports real-time engagement with thousands of concurrent users",
     impactMetric: "Sub-Second Real-Time Message Latency",
-    url: "https://ilumaasocialmarketing.vercel.app/",
+    url: "https://studio.ilumaa.com/",
     features: [
       "Sub-Second Real-Time Messaging Powered by Socket.IO",
       "Community Creation, Feeds & High-Res Media Uploads (Cloudinary)",
       "Creator Profile Discovery & Live Push Notification Engine",
       "Trending Content Algorithmic Discovery & Analytics",
     ],
-    body: "ILUMAA Socials enables users to create communities, share posts, upload media, follow creators, exchange real-time messages, receive live notifications, and discover trending content. The platform emphasizes performance, scalability, and a seamless social experience with modern UI and secure authentication.",
+    body: "ILUMAA Studio enables users to create communities, share posts, upload media, follow creators, exchange real-time messages, receive live notifications, and discover trending content. The platform emphasizes performance, scalability, and a seamless social experience with modern UI and secure authentication.",
   },
 ];
 
