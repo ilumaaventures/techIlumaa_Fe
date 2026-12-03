@@ -1,3 +1,4 @@
+
 import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -8,27 +9,19 @@ const capabilities = [
   {
     id: "strategy",
     titleLines: ["Strategy"],
-    taglines: ["Plan. Innovate.", "Lead."],
     description:
       "Transforming business challenges into scalable digital opportunities through strategic planning and innovation.",
-    bgColor: "rgba(37, 99, 235, 0.14)",
+    bgColor: "rgba(37, 99, 235, 0.10)",
     borderColor: "rgba(96, 165, 250, 0.35)",
-    iconColor: "#60A5FA",
-    glowColor: "rgba(37, 99, 235, 0.45)",
+    iconColor: "#2563EB",
+    glowColor: "rgba(37, 99, 235, 0.20)",
     icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <circle cx="12" cy="12" r="9" />
         <polygon
           points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"
-          fill="currentColor"
-          fillOpacity="0.18"
+          fill="currentColor" fillOpacity="0.18"
         />
       </svg>
     ),
@@ -36,22 +29,15 @@ const capabilities = [
   {
     id: "technology",
     titleLines: ["Technology"],
-    taglines: ["Build. Secure.", "Scale."],
     description:
       "Designing and engineering modern platforms with secure, scalable, and cloud-native architectures.",
-    bgColor: "rgba(16, 185, 129, 0.14)",
+    bgColor: "rgba(16, 185, 129, 0.10)",
     borderColor: "rgba(52, 211, 153, 0.35)",
-    iconColor: "#34D399",
-    glowColor: "rgba(16, 185, 129, 0.45)",
+    iconColor: "#059669",
+    glowColor: "rgba(16, 185, 129, 0.20)",
     icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <rect x="2.5" y="4" width="19" height="16" rx="3" />
         <polyline points="7 9 10.5 12 7 15" />
         <line x1="12.5" y1="15" x2="16.5" y2="15" />
@@ -61,22 +47,15 @@ const capabilities = [
   {
     id: "ai",
     titleLines: ["Artificial", "Intelligence"],
-    taglines: ["Automate. Augment.", "Advance."],
     description:
       "Embedding intelligent automation and AI-powered decision-making into business processes.",
-    bgColor: "rgba(168, 85, 247, 0.14)",
+    bgColor: "rgba(168, 85, 247, 0.10)",
     borderColor: "rgba(192, 132, 252, 0.35)",
-    iconColor: "#C084FC",
-    glowColor: "rgba(168, 85, 247, 0.45)",
+    iconColor: "#9333EA",
+    glowColor: "rgba(168, 85, 247, 0.20)",
     icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
         <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
         <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
@@ -92,22 +71,15 @@ const capabilities = [
   {
     id: "analytics",
     titleLines: ["Analytics"],
-    taglines: ["Analyze. Predict.", "Act."],
     description:
       "Converting complex business data into actionable insights that improve performance and decision-making.",
-    bgColor: "rgba(249, 115, 22, 0.14)",
+    bgColor: "rgba(249, 115, 22, 0.10)",
     borderColor: "rgba(251, 146, 60, 0.35)",
-    iconColor: "#FB923C",
-    glowColor: "rgba(249, 115, 22, 0.45)",
+    iconColor: "#EA580C",
+    glowColor: "rgba(249, 115, 22, 0.20)",
     icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <rect x="3.5" y="13" width="3.5" height="7.5" rx="1.2" />
         <rect x="10.25" y="8" width="3.5" height="12.5" rx="1.2" />
         <rect x="17" y="4" width="3.5" height="16.5" rx="1.2" />
@@ -117,22 +89,15 @@ const capabilities = [
   {
     id: "business-transformation",
     titleLines: ["Business", "Transformation"],
-    taglines: ["Modernize. Grow.", "Thrive."],
     description:
       "Helping organizations modernize operations, improve efficiency, and achieve sustainable digital growth.",
-    bgColor: "rgba(14, 165, 233, 0.14)",
+    bgColor: "rgba(14, 165, 233, 0.10)",
     borderColor: "rgba(56, 189, 248, 0.35)",
-    iconColor: "#38BDF8",
-    glowColor: "rgba(14, 165, 233, 0.45)",
+    iconColor: "#0284C7",
+    glowColor: "rgba(14, 165, 233, 0.20)",
     icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <rect x="3.5" y="3" width="10.5" height="18" rx="1.5" />
         <rect x="14" y="8.5" width="6.5" height="12.5" rx="1.5" />
         <line x1="6.5" y1="7" x2="6.51" y2="7" strokeWidth="2" />
@@ -154,25 +119,27 @@ const AboutSection = () => {
 
   useEffect(() => {
     if (!sectionRef.current) return;
+
     const ctx = gsap.context(() => {
-      // Animate Header
+      // Header animation
       gsap.fromTo(
         ".iconic-header-anim",
         { opacity: 0, y: 25 },
         {
           opacity: 1,
           y: 0,
-          duration: 0.7,
-          stagger: 0.1,
-          ease: "power2.out",
+          duration: 0.8,
+          stagger: 0.12,
+          ease: "power3.out",
           scrollTrigger: {
             trigger: sectionRef.current,
             start: "top 80%",
+            once: true,
           },
         }
       );
 
-      // Animate Connecting Line
+      // Connecting line reveal + continuous up/down movement
       if (trackLineRef.current) {
         gsap.fromTo(
           trackLineRef.current,
@@ -180,50 +147,106 @@ const AboutSection = () => {
           {
             scaleX: 1,
             opacity: 1,
-            duration: 1,
+            duration: 1.4,
             ease: "power3.inOut",
             transformOrigin: "left center",
             scrollTrigger: {
               trigger: sectionRef.current,
               start: "top 75%",
+              once: true,
+            },
+            onComplete: () => {
+              gsap.to(trackLineRef.current, {
+                y: -9,
+                duration: 1.5,
+                repeat: -1,
+                yoyo: true,
+                ease: "sine.inOut",
+              });
             },
           }
         );
       }
 
-      // Animate 5 Capability Nodes
+      // Capability nodes
       gsap.fromTo(
         ".iconic-node",
-        { opacity: 0, y: 32, scale: 0.92 },
+        { opacity: 0, y: 35, scale: 0.94 },
         {
           opacity: 1,
           y: 0,
           scale: 1,
-          duration: 0.7,
-          stagger: 0.1,
-          ease: "back.out(1.3)",
+          duration: 0.8,
+          stagger: 0.14,
+          ease: "back.out(1.4)",
           scrollTrigger: {
             trigger: sectionRef.current,
             start: "top 72%",
+            once: true,
           },
         }
       );
+
+      // Ambient background movement
+      gsap.to(".iconic-glow-one", {
+        x: 70,
+        y: 25,
+        scale: 1.12,
+        duration: 7,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+      });
+
+      gsap.to(".iconic-glow-two", {
+        x: -65,
+        y: -20,
+        scale: 1.15,
+        duration: 9,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+      });
+
+      gsap.to(".iconic-glow-three", {
+        x: 35,
+        y: 20,
+        duration: 8,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+      });
     }, sectionRef);
 
     return () => ctx.revert();
   }, []);
 
   return (
-    <section id="about" className="iconic-horizontal-section" ref={sectionRef}>
-      {/* Ambient background wash */}
-      <div className="iconic-horizontal-ambient" />
+    <section
+      id="about"
+      className="iconic-horizontal-section"
+      ref={sectionRef}
+    >
+      {/* Animated Light Background */}
+      <div className="iconic-horizontal-ambient">
+        <div className="iconic-glow iconic-glow-one" />
+        <div className="iconic-glow iconic-glow-two" />
+        <div className="iconic-glow iconic-glow-three" />
+        <div className="iconic-grid-overlay" />
+
+        <span className="iconic-particle particle-one" />
+        <span className="iconic-particle particle-two" />
+        <span className="iconic-particle particle-three" />
+        <span className="iconic-particle particle-four" />
+      </div>
 
       <div className="iconic-inner">
-        {/* Centered Main Header */}
+        {/* Main Header */}
         <div className="iconic-header">
           <p className="iconic-eyebrow iconic-header-anim">
             WHERE HUMAN INTELLIGENCE MEETS TECHNOLOGY
           </p>
+
           <h2 className="iconic-title iconic-header-anim">
             Technology alone doesn't create{" "}
             <span className="iconic-highlight">transformation</span>
@@ -232,16 +255,22 @@ const AboutSection = () => {
           </h2>
         </div>
 
-        {/* Horizontal Timeline Track */}
+        {/* Horizontal Timeline */}
         <div className="iconic-timeline-track">
-          {/* Continuous connecting horizontal line */}
-          <div className="iconic-connecting-line" ref={trackLineRef} />
+          <div
+            className="iconic-connecting-line"
+            ref={trackLineRef}
+          />
 
-          {/* 5 Nodes Row */}
           <div className="iconic-nodes-row">
-            {capabilities.map((item) => (
+            {capabilities.map((item, index) => (
               <div key={item.id} className="iconic-node">
-                {/* Circular Badge Disc */}
+                {/* Timeline Node */}
+                <div className="iconic-node-marker">
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                </div>
+
+                {/* Icon Badge */}
                 <div
                   className="iconic-badge-wrapper"
                   style={{
@@ -258,15 +287,17 @@ const AboutSection = () => {
                   </div>
                 </div>
 
-                {/* Node Title */}
+                {/* Title */}
                 <h3 className="iconic-node-title">
                   {item.titleLines.map((line, idx) => (
                     <span key={idx}>{line}</span>
                   ))}
                 </h3>
 
-                {/* Node Description */}
-                <p className="iconic-node-desc">{item.description}</p>
+                {/* Description */}
+                <p className="iconic-node-desc">
+                  {item.description}
+                </p>
               </div>
             ))}
           </div>
